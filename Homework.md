@@ -18,12 +18,12 @@ Submission:
 Assignment:
 
 1. Complete full CRUD for candidates using Angular (completing what was started in class).
-- Support CRUD for candidate positions (except update).
 
 Bonus:
 
-1. Support ability to endorse a candidate.
-2. Deploy
+1. Support CRUD for candidate positions (except update).
+- Support ability to endorse a candidate.
+- Deploy
 
 Submission:
 
