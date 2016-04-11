@@ -13,7 +13,7 @@ Submission:
 
 1. Create a Pull Request to the "express-mongoose-starter" branch of this repo, from your MyName-express-mongo branch.
 
-## After the Building a MEAN app lesson
+## After the Building a MEAN app lesson (adding Angular to WhenPresident)
 
 Assignment:
 
@@ -23,6 +23,7 @@ Assignment:
 Bonus:
 
 1. Support ability to endorse a candidate.
+2. Deploy
 
 Submission:
 
