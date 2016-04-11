@@ -2,7 +2,7 @@
 
 Assignment:
 
-1. Complete full CRUD functionality via Mongoose.
+1. Complete full CRUD functionality via Mongoose (completing what was started in class).
 
 Bonus:
 
@@ -17,7 +17,7 @@ Submission:
 
 Assignment:
 
-1. Complete full CRUD for candidates using Angular.
+1. Complete full CRUD for candidates using Angular (completing what was started in class).
 - Support CRUD for candidate positions (except update).
 
 Bonus:
