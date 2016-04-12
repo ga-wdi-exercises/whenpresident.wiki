@@ -9,8 +9,8 @@
 | Mongoose starter | npm install --save mongoose | https://github.com/ga-wdi-exercises/whenpresident/commit/e3ac57c4f82ca37f640b2024cbeb68a2d662e3e0 |
 | Deployed "MEN" app | Added Mogolab URL for deployment | https://github.com/ga-wdi-exercises/whenpresident/commit/02181c98a0243f9ffe02c558e837edcd3fa625d5 | 
 | Sessions / Auth starter | Can delete a position | https://github.com/ga-wdi-exercises/whenpresident/commit/88a8de4382fbe5923a9186add1832922483ade65| 
-| Sessions / Auth solution | Moved Twitter stuff to separate file | https://github.com/ga-wdi-exercises/whenpresident/commit/6938f1ae652114d7fccbbdd2d658b708ff71b57c |
-| "MEAN" starter | Added Angular dependencies | https://github.com/ga-wdi-exercises/whenpresident/commit/e77beefa1394b609bc87b27441d58fb6b0c4190d |
+| Sessions / Auth solution | Moved Twitter stuff to separate file | https://github.com/ga-wdi-exercises/whenpresident/commit/b25c9ad64534df14c3f12bc55443d4d923f00cb6 |
+| "MEAN" starter | Added Angular dependencies | https://github.com/ga-wdi-exercises/whenpresident/commit/03bba1e3d225bfbc9fefb198177f67f0a4f59a62 |
 
 ## Description
 Anyone who signs in becomes a "candidate" for the Presidency of the United States!
